@@ -2,12 +2,26 @@ name: practice
 on:
   workflow_dispatch: 
 jobs:
-  hello:
+  code:
     runs-on: ubuntu-latest
     steps:
-      - name: helloworld
-        run: echo "Hello world"
-   
+      - name: code
+        run: echo "code"
+   build:
+     runs-on: ubuntu-latest
+     steps:
+       - name: build the code
+         run: echo "building the code"
+    test:
+      runs-on: ubuntu-latest
+      steps:
+        - name: test
+          run: echo "run"
+    deploy:
+      runs-on: ubuntu-latest
+      steps:
+        - name: deploy
+          run: echo "deploy"
       
       
 
