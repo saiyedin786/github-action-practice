@@ -1,13 +1,13 @@
-name: Hello World Demo
+name: practice
 on:
-  workflow_dispatch:
+  workflow_dispatch: 
 jobs:
-  hello-world:
+  hello:
     runs-on: ubuntu-latest
     steps:
-      - name: Hello Practice
-        run: echo "Hello World! Welcome to GitHub Actions."
-
+      - name: helloworld
+        run: echo "Hello world"
+   
       
       
 
